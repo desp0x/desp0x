@@ -11,7 +11,7 @@
 
 ### About
 
-I'm a Red Team Researcher and Penetration Tester at **Beetles Cyber Security Ltd.**, based in Dhaka, Bangladesh. My work covers offensive security across **web, API, mobile (Android), and Active Directory** environments, and I build my own tooling to speed up what I do every day.
+I'm a Red Team Researcher and Penetration Tester at **Beetles Cyber Security Ltd.**, based in Dhaka, Bangladesh. My work covers offensive security across **web, API, mobile (Android & iOS), and Active Directory** environments, and I build my own tooling to speed up what I do every day.
 
 - 🛡️ Offensive security across web, API, Android, and AD
 - 🐞 Active bug bounty hunter on HackerOne and YesWeHack
